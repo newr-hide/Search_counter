@@ -2,8 +2,8 @@ import openpyxl
 
 
 
-COUNTER_GIS = r"D:\PROJECTS_GIS\LK_SEARCH\Экспорт сведений о приборах учета от 23.06.2026 09-49.xlsx"
-COUNTER_BD = r"D:\PROJECTS_GIS\LK_SEARCH\20260623_13_51_ПУ-РСО_1.xlsx"
+COUNTER_GIS = r"D:\PROJECTS_GIS\COUNTER_SEARCH\Экспорт сведений о приборах учета от 24.06.2026 06-29.xlsx"
+COUNTER_BD = r"D:\PROJECTS_GIS\COUNTER_SEARCH\20260624_10_30_ПУ-РСО_1.xlsx"
 
 # Загружаем оба файла Excel
 workbook1 = openpyxl.load_workbook(COUNTER_BD)
